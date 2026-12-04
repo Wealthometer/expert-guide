@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:08:22
+environment: staging
+
+service:
+  name: ykelivnb
+  port: 3081
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 35
+  quality: standard

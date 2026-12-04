@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 04:23:36
+environment: development
+
+service:
+  name: elasxpgi
+  port: 3556
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 25
+  quality: buggy

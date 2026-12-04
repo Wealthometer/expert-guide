@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:26:22
+environment: development
+
+service:
+  name: wacxltuf
+  port: 3259
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 27
+  quality: excellent

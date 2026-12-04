@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T03:21:43",
+                     "branch":  "feature/update-utils-9451",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  3280,
+                 "type":  "metric",
+                 "payload":  "QovetWJmCrAPLpFyMHOVhGEajlbfgznc",
+                 "priority":  1,
+                 "status":  "active"
+             }
+}

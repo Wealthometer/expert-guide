@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T03:51:43",
+                     "branch":  "hotfix/fix-service-7962",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  3368,
+                 "type":  "event",
+                 "payload":  "USrGPDkfRjeqLcHQtKaVWJupbwyzAMFs",
+                 "priority":  3,
+                 "status":  "active"
+             }
+}
